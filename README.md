@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/14LandingRebound` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppLandingRebound`](https://github.com/YuZhangWang/CppLandingRebound) |
-| 配套博客 | [Landing Rebound](https://yuzhang.wang/project-cpp-landing-rebound/) |
+| 配套博客 | [Landing Rebound](https://yuzhang.wang/210-cpp-landing-rebound/) |
 
 ## 目录结构
 
@@ -125,7 +125,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Landing Rebound](https://yuzhang.wang/project-cpp-landing-rebound/)
+- 博客文章：[Landing Rebound](https://yuzhang.wang/210-cpp-landing-rebound/)
 - GitHub 仓库：[CppLandingRebound](https://github.com/YuZhangWang/CppLandingRebound)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
